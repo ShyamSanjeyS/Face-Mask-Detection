@@ -1,0 +1,8 @@
+opencv-python
+numpy
+Pillow
+pyttsx3
+joblib
+matplotlib
+scikit-learn
+streamlit
